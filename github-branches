@@ -1,0 +1,13 @@
+PS C:\Users\Waiez Qureshi\mcino-Introduction-to-Git-and-GitHub> cd "$HOME\mcino-Introduction-to-Git-and-GitHub"
+>> git branch -avv
+  bug-fix-typo                53b9f55 Fix copyright year in README
+* main                        53b9f55 [origin/main: ahead 1] Fix copyright year in README
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 53b9f55 Fix copyright year in README
+  remotes/origin/main         ad95b0a Create close_pr.yml
+PS C:\Users\Waiez Qureshi\mcino-Introduction-to-Git-and-GitHub> git branch -avv | Tee-Object github-branches
+  bug-fix-typo                53b9f55 Fix copyright year in README
+* main                        53b9f55 [origin/main: ahead 1] Fix copyright year in README
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 53b9f55 Fix copyright year in README
+  remotes/origin/main         ad95b0a Create close_pr.yml
